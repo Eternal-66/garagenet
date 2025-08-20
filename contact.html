@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GarageNet - Contact</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">GarageNet</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mechanics.html">Find Mechanics</a></li>
+        <li><a href="booking.html">Book Service</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h1>Get in Touch</h1>
+      <p>Have questions, feedback, or need support? Fill out the form below and we'll get back to you.</p>
+      
+      <form id="contactForm">
+        <label for="name">Name*</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email*</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject*</label>
+        <input type="text" id="subject" name="subject" required>
+
+        <label for="message">Message*</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div id="confirmation" class="hidden">
+        <h2>✅ Message Sent</h2>
+        <p>Thanks for reaching out! We’ll get back to you shortly.</p>
+      </div>
+
+      <div class="contact-info">
+        <h3>Other ways to reach us</h3>
+        <p>Email: support@garagenet.com</p>
+        <p>Phone: +91-9876543210</p>
+        <p>Address: GarageNet HQ, Mumbai, India</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="contact.js"></script>
+</body>
+</html>

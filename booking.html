@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GarageNet - Book a Service</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">GarageNet</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mechanics.html">Find a Mechanic</a></li>
+        <li><a href="booking.html">Book Service</a></li>
+        <li><a href="dashboard.html">Mechanic Dashboard</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="booking-section">
+      <h2>Book a Service</h2>
+      <form id="bookingForm">
+        <label for="name">Full Name*</label>
+        <input type="text" id="name" required>
+
+        <label for="contact">Phone or Email*</label>
+        <input type="text" id="contact" required>
+
+        <label for="vehicle">Vehicle Details (Make, Model, Year)*</label>
+        <input type="text" id="vehicle" required>
+
+        <label for="service">Service Type*</label>
+        <select id="service" required>
+          <option value="">-- Select Service --</option>
+          <option>Oil Change</option>
+          <option>Brake Service</option>
+          <option>AC Repair</option>
+          <option>Tire Replacement</option>
+          <option>Engine Diagnostics</option>
+          <option>Battery Replacement</option>
+          <option>Other</option>
+        </select>
+
+        <label for="date">Preferred Date*</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Preferred Time*</label>
+        <input type="time" id="time" required>
+
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" rows="4"></textarea>
+
+        <button type="submit">Submit Booking</button>
+      </form>
+
+      <div id="confirmation" class="confirmation hidden">
+        <h3>✅ Booking Confirmed!</h3>
+        <p>Your request has been submitted. A mechanic will contact you shortly.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GarageNet. All rights reserved.</p>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>

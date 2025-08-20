@@ -1,0 +1,91 @@
+/* Mechanics Page Styles */
+
+/* General Reset */
+* {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+
+body {background-color: #f9f9f9; color: #333;}
+
+/* Navbar */
+.navbar {display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; background: #111; color: #fff;}
+.navbar .logo {font-size: 1.5em; font-weight: bold;}
+.nav-links {list-style: none; display: flex; gap: 20px;}
+.nav-links li a {color: #fff; text-decoration: none; font-weight: 500; transition: color 0.3s;}
+.nav-links li a:hover, .nav-links li a.active {color: #aaa;}
+
+/* Hero */
+.hero {text-align: center; padding: 80px 20px; background: #222; color: #fff;}
+.hero h1 {font-size: 2.2em; margin-bottom: 10px;}
+.hero p {font-size: 1.1em; color: #ccc; margin-bottom: 20px;}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  max-width: 600px;
+  position: relative;
+}
+
+#searchBox {
+  flex: 1;
+  padding: 10px 40px 10px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#clearBtn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #666;
+}
+
+#clearBtn:hover {
+  color: black;
+}
+
+/* Mechanics Grid */
+#mechanicList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px 20px;
+}
+
+.mechanic-card {
+  background: #fff;
+  border-radius: 8px;
+  width: 280px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  text-align: left;
+}
+
+.mechanic-card:hover {
+  transform: translateY(-5px);
+}
+
+.mechanic-card h3 {
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.mechanic-card p {
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.mechanic-card .rating {
+  font-weight: bold;
+  color: #000;
+}
+
+/* Footer */
+footer {text-align: center; padding: 20px; background: #111; color: #aaa; margin-top: 50px;}
